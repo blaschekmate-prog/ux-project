@@ -9,7 +9,7 @@
 
 ### 2. Subby (vagy hasonló előfizetés-követő app)
 - Kép: `img/ref-02-subby.png`
-- Link: https://play.google.com/store
+- Link: https://subby.online/hu/
 - Klasszikus előfizetés-kezelő, amely kategóriákba sorolja a visszatérő díjakat és emlékeztet a fordulónapokra. Hasznos a bontás logikája miatt, viszont a beállításai sokszor túlzsúfoltak egy minimál MVP-hez képest.
 
 ### 3. Splitwise
@@ -31,13 +31,13 @@
 
 ### 6. Apple Subscriptions (iOS beállítások)
 - Kép: `img/ref-06-apple-subscriptions.png`
-- Link: https://support.apple.com/
+- Link: https://support.apple.com/hu-hu/118428
 - Natív, letisztult lista az aktív, lejáró és próbaidőszakos előfizetésekről egyértelmű dátumokkal. Erős referencia a státuszjelzők és a lemondás előtti tájékoztatás egyszerűségére.
 
-### 7. Google Play — Előfizetések nézet
-- Kép: `img/ref-07-google-play-subscriptions.png`
-- Link: https://support.google.com/googleplay/
-- Gyors áttekintést ad a megújítási dátumokról és a szüneteltetett tételekről egyetlen képernyőn. Jól mutatja a minimális metaadat-sűrűséget, amit a főoldali kártyáknál érdemes követni.
+### 7. Setapp — Alkalmazás- és előfizetés-katalógus
+- Kép: `img/ref-07-setapp.png`
+- Link: https://setapp.com/
+- Egyetlen havi díjhoz kötött alkalmazáscsomagok katalógusa, amely jól mutatja, hogyan lehet többféle eszközt egy közös előfizetéses keretben bemutatni. A SubTrack számára a tiszta kártyás bontás és az átlátható árazási logika miatt hasznos minta.
 
 ## Vizuális referenciák (3)
 
