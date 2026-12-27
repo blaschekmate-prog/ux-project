@@ -1,20 +1,20 @@
-# <Az app neve>: <az ötlet egy mondatban>
+# <előfizetés figyelő>: <figyeli az előfizetéseid>
 
-Hallgató: <a neved>  ·  Platform: <iOS | Android | reszponzív web>
-Figma tervfájl: <link, "anyone with the link can view">
+Hallgató: <Blaschek Máté Bálint>  ·  Platform: <iOS | Android>
+Figma tervfájl: https://www.figma.com/board/GULivNrKWiNigxNexKjeVP/El%C5%91fizet%C3%A9s-figyel%C5%91?t=J7zdK0ErI2WeCDPi-1
 FigJam kutatási tábla: <link, "anyone with the link can view">
-Prototípus: <link, a 6. lépésből>
+Prototípus: https://www.figma.com/proto/KlsllrYo7B1pb2uYnc3vAJ?node-id=0-1&t=bqZCHdkEJTEAkYrx-6
 
 ## Az ötlet egy mondatban
-<App> segít <kiknek>, hogy <mit tegyenek>, amikor <helyzet>.
+Az app segít bárkinek akinek vannak előfizetései átláthatóbbá tenni és összegezni kiadásait ilyen téren.
 
 ## Állapot
-- [ ] 1. lépés · Ötlet és referenciák (határidő: 2. alkalom)
-- [ ] 2. lépés · Benchmark és interjúk (határidő: 3. alkalom)
-- [ ] 3. lépés · Insightok, perszóna, journey map, probléma (határidő: 4. alkalom)
-- [ ] 4. lépés · Koncepció, oldaltérkép, user flow, drótvázak (határidő: 5. alkalom)
-- [ ] 5. lépés · UI kit, képernyők, heurisztikus értékelés (határidő: 6. alkalom)
-- [ ] 6. lépés · Prototípus, teszt, esettanulmány (határidő: záró bemutató)
+- [ ] 1. lépés · Ötlet és referenciák 
+- [ ] 2. lépés · Benchmark és interjúk 
+- [ ] 3. lépés · Insightok, perszóna, journey map, probléma 
+- [ ] 4. lépés · Koncepció, oldaltérkép, user flow, drótvázak
+- [ ] 5. lépés · UI kit, képernyők, heurisztikus értékelés
+- [ ] 6. lépés · Prototípus, teszt, esettanulmány
 
-## AI-használat (a teljes projekt)
-<eszköz · mire · mit változtattam rajta>, vagy: nem használtam
+## AI-használat 
+gemini segítségét használtam az app kinézetének tervezésekor, ikonok készítéséhez.
