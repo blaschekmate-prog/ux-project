@@ -1,10 +1,10 @@
 
-# SubTrack — Előfizetés-figyelő app
+Előfizetés-figyelő app
 
 - **Hallgató:** Blaschek Máté Bálint
 - **Platform:** iOS / Android
 - **Figma tervfájl:** https://www.figma.com/board/GULivNrKWiNigxNexKjeVP/El%C5%91fizet%C3%A9s-figyel%C5%91?t=J7zdK0ErI2WeCDPi-1
-- **FigJam kutatási tábla:** még nincs megadva
+- **FigJam kutatási tábla:** https://www.figma.com/board/z7d8Cp3ZjBZqZa52nyNcIc/Untitled?node-id=0-1&t=G0gk6YTXQjbjNS9E-1
 - **Prototípus:** https://www.figma.com/proto/KlsllrYo7B1pb2uYnc3vAJ?node-id=0-1&t=bqZCHdkEJTEAkYrx-6
 
 ## Állapotlista
