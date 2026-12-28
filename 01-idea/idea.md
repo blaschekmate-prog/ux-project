@@ -1,4 +1,4 @@
-# SubTrack — Ötletleírás
+# Ötletleírás
 
 ## Munkacím
 SubTrack (Előfizetés-figyelő app)
