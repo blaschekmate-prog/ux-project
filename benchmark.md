@@ -1,4 +1,4 @@
-# Benchmark — SubTrack
+# Benchmark
 
 **Feladat (cél):** Rögzíts egy új havi előfizetést, és ellenőrizd a következő 30 nap várható költségét.
 
